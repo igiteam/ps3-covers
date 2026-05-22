@@ -1,0 +1,14 @@
+These codes had covers but were removed as duplicates:
+============================================================
+BLUS30500 - Fallout: New Vegas
+BCAS20317 - Ragnarok Odyssey ACE
+BCES00591 - inFamous
+BCES01010 - Twisted Metal
+BCAS20007 - Railfan
+BCAS20074 - inFamous
+BLUS30773 - Disney Universe
+NPUA80969 - MLB 14: The Show
+BLJS10019 - Haze
+BLES01542 - Brave: The Video Game
+
+... and 796 more
